@@ -1,18 +1,6 @@
 {
-  "updated": "2026-11-28T02:47:43.708Z",
+  "updated": "2026-11-29T01:24:10.726Z",
   "trends": [
-    {
-      "text": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
-      "link": "https://arxiv.org/abs/2611.26603v1"
-    },
-    {
-      "text": "SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research",
-      "link": "https://arxiv.org/abs/2611.26601v1"
-    },
-    {
-      "text": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
-      "link": "https://arxiv.org/abs/2611.26596v1"
-    },
     {
       "text": "Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification under Correlated Reasoning",
       "link": "https://arxiv.org/abs/2611.26592v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2611.33745v1"
     },
     {
-      "text": "OrbACE: Orbital and Atomic Cluster Expansion",
-      "link": "https://arxiv.org/abs/2611.33743v1"
-    },
-    {
       "text": "FlashProve-Next: Verifiable Inference for Production LLM APIs",
       "link": "https://arxiv.org/abs/2611.33741v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Enhancing Maritime Domain Awareness using Latent Space Representations",
       "link": "https://arxiv.org/abs/2611.34899v1"
+    },
+    {
+      "text": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
+      "link": "https://arxiv.org/abs/2611.34894v1"
+    },
+    {
+      "text": "Don't post generated/AI-edited comments. HN is for conversation between humans",
+      "link": "https://news.ycombinator.com/newsguidelines.html#generated"
+    },
+    {
+      "text": "I believe there are entire companies right now under AI psychosis",
+      "link": "https://twitter.com/mitchellh/status/2055380239711457578"
+    },
+    {
+      "text": "I'm Tired of Talking to AI",
+      "link": "https://orchidfiles.com/im-tired-of-ai-generated-answers/"
     }
   ]
 }

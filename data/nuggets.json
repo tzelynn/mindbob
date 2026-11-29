@@ -1,21 +1,6 @@
 {
-  "updated": "2026-11-28T02:47:43.708Z",
+  "updated": "2026-11-29T01:24:10.726Z",
   "entries": [
-    {
-      "id": "2026-11-15",
-      "date": "2026-11-15",
-      "publishAt": "2026-11-15T00:00:00.000Z",
-      "fact": {
-        "text": "The word \"set\" has more definitions than any other word in the English language.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
-        "source": "pool",
-        "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
-        "link": "https://arxiv.org/abs/2611.14505v1"
-      }
-    },
     {
       "id": "2026-11-16",
       "date": "2026-11-16",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "OrbACE: Orbital and Atomic Cluster Expansion",
         "link": "https://arxiv.org/abs/2611.33743v1"
+      }
+    },
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "publishAt": "2026-11-29T00:00:00.000Z",
+      "fact": {
+        "text": "Kelsey Grammar sings and plays the piano for the theme song of Fraiser.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "source": "pool",
+        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "link": "https://arxiv.org/abs/2611.34934v1"
       }
     }
   ]
