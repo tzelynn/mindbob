@@ -1,13 +1,6 @@
 {
-  "updated": "2026-11-29T01:24:09.945Z",
+  "updated": "2026-11-30T02:01:18.163Z",
   "entries": [
-    {
-      "id": "2026-11-16",
-      "date": "2026-11-16",
-      "publishAt": "2026-11-16T00:00:00.000Z",
-      "word": "butterfly",
-      "source": "fallback"
-    },
     {
       "id": "2026-11-17",
       "date": "2026-11-17",
@@ -97,6 +90,13 @@
       "date": "2026-11-29",
       "publishAt": "2026-11-29T00:00:00.000Z",
       "word": "bike",
+      "source": "fallback"
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "publishAt": "2026-11-30T00:00:00.000Z",
+      "word": "snail",
       "source": "fallback"
     }
   ]

@@ -1,21 +1,6 @@
 {
-  "updated": "2026-11-29T01:24:10.726Z",
+  "updated": "2026-11-30T02:01:22.564Z",
   "entries": [
-    {
-      "id": "2026-11-16",
-      "date": "2026-11-16",
-      "publishAt": "2026-11-16T00:00:00.000Z",
-      "fact": {
-        "text": "Al Capone`s business card said he was a used furniture dealer.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-        "source": "pool",
-        "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-        "link": "https://arxiv.org/abs/2611.17323v1"
-      }
-    },
     {
       "id": "2026-11-17",
       "date": "2026-11-17",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Attack Policy Selection can Mislead Monitor Evaluators",
         "link": "https://arxiv.org/abs/2611.34934v1"
+      }
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "publishAt": "2026-11-30T00:00:00.000Z",
+      "fact": {
+        "text": "In Vermont, the ratio of cows to people is 10:1",
+        "source": "api"
+      },
+      "trend": {
+        "text": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+        "source": "pool",
+        "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+        "link": "https://arxiv.org/abs/2611.34920v1"
       }
     }
   ]

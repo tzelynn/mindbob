@@ -1,18 +1,6 @@
 {
-  "updated": "2026-11-29T01:24:10.726Z",
+  "updated": "2026-11-30T02:01:22.564Z",
   "trends": [
-    {
-      "text": "Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification under Correlated Reasoning",
-      "link": "https://arxiv.org/abs/2611.26592v1"
-    },
-    {
-      "text": "Open source AI is the path forward",
-      "link": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/"
-    },
-    {
-      "text": "IDF killed Gaza aid workers at point blank range in 2025 massacre: Report",
-      "link": "https://www.dropsitenews.com/p/israeli-soldiers-tel-sultan-gaza-red-crescent-civil-defense-massacre-report-forensic-architecture-earshot"
-    },
     {
       "text": "A Cascaded Framework with a Cross-Attention-Guided Mamba-CNN Model for Pre- and Post-Treatment Glioma Segmentation",
       "link": "https://arxiv.org/abs/2611.29792v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2611.34935v1"
     },
     {
-      "text": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "link": "https://arxiv.org/abs/2611.34934v1"
-    },
-    {
       "text": "A gene informed benchmark for BioScoring of pathology foundation models",
       "link": "https://arxiv.org/abs/2611.34930v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "I'm Tired of Talking to AI",
       "link": "https://orchidfiles.com/im-tired-of-ai-generated-answers/"
+    },
+    {
+      "text": "Bypassing airport security via SQL injection",
+      "link": "https://ian.sh/tsa"
+    },
+    {
+      "text": "Air Con: $1697 for an on/off switch",
+      "link": "https://blog.hopefullyuseful.com/blog/advantage-air-ezone-tablet-diy-repair/"
+    },
+    {
+      "text": "Local AI needs to be the norm",
+      "link": "https://unix.foo/posts/local-ai-needs-to-be-norm/"
+    },
+    {
+      "text": "AI-generated posters don’t have to be horrible",
+      "link": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html"
     }
   ]
 }
