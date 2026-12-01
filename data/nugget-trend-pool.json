@@ -1,18 +1,6 @@
 {
-  "updated": "2026-11-30T02:01:22.564Z",
+  "updated": "2026-12-01T09:26:04.682Z",
   "trends": [
-    {
-      "text": "A Cascaded Framework with a Cross-Attention-Guided Mamba-CNN Model for Pre- and Post-Treatment Glioma Segmentation",
-      "link": "https://arxiv.org/abs/2611.29792v1"
-    },
-    {
-      "text": "Tabular Foundation Models for Weighted Regression and Classification",
-      "link": "https://arxiv.org/abs/2611.29789v1"
-    },
-    {
-      "text": "S1Arena-MM: Which Multimodal Decisions Can Be Left to System 1?",
-      "link": "https://arxiv.org/abs/2611.29773v1"
-    },
     {
       "text": "RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks",
       "link": "https://arxiv.org/abs/2611.31873v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2611.34923v1"
     },
     {
-      "text": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "link": "https://arxiv.org/abs/2611.34920v1"
-    },
-    {
       "text": "Enhancing Maritime Domain Awareness using Latent Space Representations",
       "link": "https://arxiv.org/abs/2611.34899v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "AI-generated posters don’t have to be horrible",
       "link": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html"
+    },
+    {
+      "text": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "link": "https://arxiv.org/abs/2611.41908v1"
+    },
+    {
+      "text": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "link": "https://arxiv.org/abs/2611.41906v1"
+    },
+    {
+      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "link": "https://arxiv.org/abs/2611.41901v1"
+    },
+    {
+      "text": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "link": "https://arxiv.org/abs/2611.41894v1"
     }
   ]
 }
