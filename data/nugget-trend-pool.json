@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-01T09:26:04.682Z",
+  "updated": "2026-12-02T16:15:35.701Z",
   "trends": [
-    {
-      "text": "RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks",
-      "link": "https://arxiv.org/abs/2611.31873v1"
-    },
-    {
-      "text": "Subliminal Learning Crosses Modalities",
-      "link": "https://arxiv.org/abs/2611.31870v1"
-    },
-    {
-      "text": "No Fixed Configuration Is Best: Context- and Cost-Aware Tuning of LLM Pipelines, with an Application to Schema Matching and Mapping",
-      "link": "https://arxiv.org/abs/2611.31864v1"
-    },
     {
       "text": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
       "link": "https://arxiv.org/abs/2611.33748v1"
@@ -58,10 +46,6 @@
       "link": "https://news.ycombinator.com/newsguidelines.html#generated"
     },
     {
-      "text": "I believe there are entire companies right now under AI psychosis",
-      "link": "https://twitter.com/mitchellh/status/2055380239711457578"
-    },
-    {
       "text": "I'm Tired of Talking to AI",
       "link": "https://orchidfiles.com/im-tired-of-ai-generated-answers/"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
       "link": "https://arxiv.org/abs/2611.41894v1"
+    },
+    {
+      "text": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2612.02448v1"
+    },
+    {
+      "text": "WASD: Writing Agents Steer Dreams",
+      "link": "https://arxiv.org/abs/2612.02446v1"
+    },
+    {
+      "text": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "link": "https://arxiv.org/abs/2612.02447v1"
+    },
+    {
+      "text": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "link": "https://arxiv.org/abs/2612.02442v1"
     }
   ]
 }

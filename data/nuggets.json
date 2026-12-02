@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-01T09:26:04.682Z",
+  "updated": "2026-12-02T16:15:35.701Z",
   "entries": [
-    {
-      "id": "2026-11-18",
-      "date": "2026-11-18",
-      "publishAt": "2026-11-18T00:00:00.000Z",
-      "fact": {
-        "text": "Coca-Cola contained Coca (whose active ingredient is cocaine) from 1885 to 1903.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "My AI skeptic friends are all nuts",
-        "source": "pool",
-        "title": "My AI skeptic friends are all nuts",
-        "link": "https://fly.io/blog/youre-all-nuts/"
-      }
-    },
     {
       "id": "2026-11-19",
       "date": "2026-11-19",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "I believe there are entire companies right now under AI psychosis",
         "link": "https://twitter.com/mitchellh/status/2055380239711457578"
+      }
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "publishAt": "2026-12-02T00:00:00.000Z",
+      "fact": {
+        "text": "Until 1994, world maps and globes sold in Albania only had Albania on them.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Local AI needs to be the norm",
+        "source": "pool",
+        "title": "Local AI needs to be the norm",
+        "link": "https://unix.foo/posts/local-ai-needs-to-be-norm/"
       }
     }
   ]
