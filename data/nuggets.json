@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-02T16:15:35.701Z",
+  "updated": "2026-12-03T20:35:19.895Z",
   "entries": [
-    {
-      "id": "2026-11-19",
-      "date": "2026-11-19",
-      "publishAt": "2026-11-19T00:00:00.000Z",
-      "fact": {
-        "text": "Russians generally answer the phone by saying, \"I'm listening\".",
-        "source": "api"
-      },
-      "trend": {
-        "text": "On-policy distillation as a Backdoor Propagation Channel",
-        "source": "pool",
-        "title": "On-policy distillation as a Backdoor Propagation Channel",
-        "link": "https://arxiv.org/abs/2611.19207v1"
-      }
-    },
     {
       "id": "2026-11-20",
       "date": "2026-11-20",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Local AI needs to be the norm",
         "link": "https://unix.foo/posts/local-ai-needs-to-be-norm/"
+      }
+    },
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "publishAt": "2026-12-03T00:00:00.000Z",
+      "fact": {
+        "text": "A shark is the only fish that can blink with both eyes.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "source": "pool",
+        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "link": "https://arxiv.org/abs/2611.41901v1"
       }
     }
   ]

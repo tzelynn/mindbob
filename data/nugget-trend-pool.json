@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-02T16:15:35.701Z",
+  "updated": "2026-12-03T20:35:19.895Z",
   "trends": [
-    {
-      "text": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
-      "link": "https://arxiv.org/abs/2611.33748v1"
-    },
-    {
-      "text": "WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation",
-      "link": "https://arxiv.org/abs/2611.33745v1"
-    },
-    {
-      "text": "FlashProve-Next: Verifiable Inference for Production LLM APIs",
-      "link": "https://arxiv.org/abs/2611.33741v1"
-    },
     {
       "text": "Tokenisation is not in APX",
       "link": "https://arxiv.org/abs/2611.34938v1"
@@ -58,10 +46,6 @@
       "link": "https://blog.hopefullyuseful.com/blog/advantage-air-ezone-tablet-diy-repair/"
     },
     {
-      "text": "Local AI needs to be the norm",
-      "link": "https://unix.foo/posts/local-ai-needs-to-be-norm/"
-    },
-    {
       "text": "AI-generated posters don’t have to be horrible",
       "link": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "link": "https://arxiv.org/abs/2612.02442v1"
+    },
+    {
+      "text": "Grounded Policy Learning for Computer Use Agents",
+      "link": "https://arxiv.org/abs/2612.04357v1"
+    },
+    {
+      "text": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "link": "https://arxiv.org/abs/2612.04353v1"
+    },
+    {
+      "text": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "link": "https://arxiv.org/abs/2612.04348v1"
+    },
+    {
+      "text": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "link": "https://arxiv.org/abs/2612.04338v1"
     }
   ]
 }
