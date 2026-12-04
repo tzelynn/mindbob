@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-03T20:35:19.895Z",
+  "updated": "2026-12-04T10:49:19.454Z",
   "trends": [
-    {
-      "text": "Tokenisation is not in APX",
-      "link": "https://arxiv.org/abs/2611.34938v1"
-    },
-    {
-      "text": "Can image generation help visual reasoning? An empirical study",
-      "link": "https://arxiv.org/abs/2611.34935v1"
-    },
-    {
-      "text": "A gene informed benchmark for BioScoring of pathology foundation models",
-      "link": "https://arxiv.org/abs/2611.34930v1"
-    },
     {
       "text": "Diverse Alternative Reasoning Traces for Hard Math Problems",
       "link": "https://arxiv.org/abs/2611.34928v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2611.41906v1"
     },
     {
-      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "link": "https://arxiv.org/abs/2611.41901v1"
-    },
-    {
       "text": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
       "link": "https://arxiv.org/abs/2611.41894v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
       "link": "https://arxiv.org/abs/2612.04338v1"
+    },
+    {
+      "text": "Learning to Learn Experiential Knowledge",
+      "link": "https://arxiv.org/abs/2612.06319v1"
+    },
+    {
+      "text": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "link": "https://arxiv.org/abs/2612.06318v1"
+    },
+    {
+      "text": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "link": "https://arxiv.org/abs/2612.06312v1"
+    },
+    {
+      "text": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "link": "https://arxiv.org/abs/2612.06311v1"
     }
   ]
 }

@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-03T20:35:19.895Z",
+  "updated": "2026-12-04T10:49:19.454Z",
   "entries": [
-    {
-      "id": "2026-11-20",
-      "date": "2026-11-20",
-      "publishAt": "2026-11-20T00:00:00.000Z",
-      "fact": {
-        "text": "Louisiana's capital building is the tallest one of any U.S. state.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "How VLMs Plan What's Next",
-        "source": "pool",
-        "title": "How VLMs Plan What's Next",
-        "link": "https://arxiv.org/abs/2611.21600v1"
-      }
-    },
     {
       "id": "2026-11-21",
       "date": "2026-11-21",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
         "link": "https://arxiv.org/abs/2611.41901v1"
+      }
+    },
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "publishAt": "2026-12-04T00:00:00.000Z",
+      "fact": {
+        "text": "There are more plastic flamingos in the U.S that there are real ones.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+        "source": "pool",
+        "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+        "link": "https://arxiv.org/abs/2612.02447v1"
       }
     }
   ]
