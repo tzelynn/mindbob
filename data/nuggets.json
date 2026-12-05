@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-04T10:49:19.454Z",
+  "updated": "2026-12-05T02:31:27.854Z",
   "entries": [
-    {
-      "id": "2026-11-21",
-      "date": "2026-11-21",
-      "publishAt": "2026-11-21T00:00:00.000Z",
-      "fact": {
-        "text": "Only female mosquitoes bite.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "An inexact stochastic variance-reduced gradient method for constrained convex finite-sum optimization",
-        "source": "pool",
-        "title": "An inexact stochastic variance-reduced gradient method for constrained convex finite-sum optimization",
-        "link": "https://arxiv.org/abs/2611.23221v1"
-      }
-    },
     {
       "id": "2026-11-22",
       "date": "2026-11-22",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
         "link": "https://arxiv.org/abs/2612.02447v1"
+      }
+    },
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "publishAt": "2026-12-05T00:00:00.000Z",
+      "fact": {
+        "text": "The Black Death reduced the population of Europe by one third in the period from 1347 to 1351.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+        "source": "pool",
+        "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+        "link": "https://arxiv.org/abs/2612.04348v1"
       }
     }
   ]

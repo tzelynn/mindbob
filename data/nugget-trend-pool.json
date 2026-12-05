@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-04T10:49:19.454Z",
+  "updated": "2026-12-05T02:31:27.854Z",
   "trends": [
-    {
-      "text": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "link": "https://arxiv.org/abs/2611.34928v1"
-    },
-    {
-      "text": "Mixture-of-Loops Transformer",
-      "link": "https://arxiv.org/abs/2611.34923v1"
-    },
-    {
-      "text": "Enhancing Maritime Domain Awareness using Latent Space Representations",
-      "link": "https://arxiv.org/abs/2611.34899v1"
-    },
     {
       "text": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
       "link": "https://arxiv.org/abs/2611.34894v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.02446v1"
     },
     {
-      "text": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-      "link": "https://arxiv.org/abs/2612.02447v1"
-    },
-    {
       "text": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "link": "https://arxiv.org/abs/2612.02442v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Sphere Encoders for One-Step Text-to-Image Generation",
       "link": "https://arxiv.org/abs/2612.06311v1"
+    },
+    {
+      "text": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "link": "https://arxiv.org/abs/2612.06308v1"
+    },
+    {
+      "text": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "link": "https://arxiv.org/abs/2612.06309v1"
+    },
+    {
+      "text": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "link": "https://arxiv.org/abs/2612.06305v1"
+    },
+    {
+      "text": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "link": "https://arxiv.org/abs/2612.06304v1"
     }
   ]
 }
