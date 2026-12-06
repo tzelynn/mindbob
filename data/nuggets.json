@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-05T02:31:27.854Z",
+  "updated": "2026-12-06T01:46:14.834Z",
   "entries": [
-    {
-      "id": "2026-11-22",
-      "date": "2026-11-22",
-      "publishAt": "2026-11-22T00:00:00.000Z",
-      "fact": {
-        "text": "Only one in two billion people will live to be 116 or older.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "Decomposing SGD Dynamics in Neural Networks: Teacher-Induced Spikes and Variance Inflation",
-        "source": "pool",
-        "title": "Decomposing SGD Dynamics in Neural Networks: Teacher-Induced Spikes and Variance Inflation",
-        "link": "https://arxiv.org/abs/2611.24908v1"
-      }
-    },
     {
       "id": "2026-11-23",
       "date": "2026-11-23",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
         "link": "https://arxiv.org/abs/2612.04348v1"
+      }
+    },
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "publishAt": "2026-12-06T00:00:00.000Z",
+      "fact": {
+        "text": "Scotland has more redheads than any other part of the world.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "source": "pool",
+        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "link": "https://arxiv.org/abs/2612.06312v1"
       }
     }
   ]

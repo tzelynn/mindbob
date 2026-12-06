@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-05T02:31:27.854Z",
+  "updated": "2026-12-06T01:46:14.834Z",
   "trends": [
-    {
-      "text": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
-      "link": "https://arxiv.org/abs/2611.34894v1"
-    },
-    {
-      "text": "Don't post generated/AI-edited comments. HN is for conversation between humans",
-      "link": "https://news.ycombinator.com/newsguidelines.html#generated"
-    },
-    {
-      "text": "I'm Tired of Talking to AI",
-      "link": "https://orchidfiles.com/im-tired-of-ai-generated-answers/"
-    },
     {
       "text": "Bypassing airport security via SQL injection",
       "link": "https://ian.sh/tsa"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.04353v1"
     },
     {
-      "text": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "link": "https://arxiv.org/abs/2612.04348v1"
-    },
-    {
       "text": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
       "link": "https://arxiv.org/abs/2612.04338v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
       "link": "https://arxiv.org/abs/2612.06304v1"
+    },
+    {
+      "text": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+      "link": "https://arxiv.org/abs/2612.06303v1"
+    },
+    {
+      "text": "Open source AI is the path forward",
+      "link": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/"
+    },
+    {
+      "text": "My AI skeptic friends are all nuts",
+      "link": "https://fly.io/blog/youre-all-nuts/"
+    },
+    {
+      "text": "IDF killed Gaza aid workers at point blank range in 2025 massacre: Report",
+      "link": "https://www.dropsitenews.com/p/israeli-soldiers-tel-sultan-gaza-red-crescent-civil-defense-massacre-report-forensic-architecture-earshot"
     }
   ]
 }
