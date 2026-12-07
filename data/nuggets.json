@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-06T01:46:14.834Z",
+  "updated": "2026-12-07T01:55:43.758Z",
   "entries": [
-    {
-      "id": "2026-11-23",
-      "date": "2026-11-23",
-      "publishAt": "2026-11-23T00:00:00.000Z",
-      "fact": {
-        "text": "Every acre of American crops harvested contains 100 pounds of insects.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning",
-        "source": "pool",
-        "title": "One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning",
-        "link": "https://arxiv.org/abs/2611.26617v1"
-      }
-    },
     {
       "id": "2026-11-24",
       "date": "2026-11-24",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
         "link": "https://arxiv.org/abs/2612.06312v1"
+      }
+    },
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "publishAt": "2026-12-07T00:00:00.000Z",
+      "fact": {
+        "text": "There are more than 10 million bricks in the Empire State Building.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+        "source": "pool",
+        "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+        "link": "https://arxiv.org/abs/2612.06305v1"
       }
     }
   ]

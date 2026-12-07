@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-06T01:46:14.834Z",
+  "updated": "2026-12-07T01:55:43.758Z",
   "trends": [
-    {
-      "text": "Bypassing airport security via SQL injection",
-      "link": "https://ian.sh/tsa"
-    },
-    {
-      "text": "Air Con: $1697 for an on/off switch",
-      "link": "https://blog.hopefullyuseful.com/blog/advantage-air-ezone-tablet-diy-repair/"
-    },
-    {
-      "text": "AI-generated posters don’t have to be horrible",
-      "link": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html"
-    },
     {
       "text": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
       "link": "https://arxiv.org/abs/2611.41908v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.06318v1"
     },
     {
-      "text": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "link": "https://arxiv.org/abs/2612.06312v1"
-    },
-    {
       "text": "Sphere Encoders for One-Step Text-to-Image Generation",
       "link": "https://arxiv.org/abs/2612.06311v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "IDF killed Gaza aid workers at point blank range in 2025 massacre: Report",
       "link": "https://www.dropsitenews.com/p/israeli-soldiers-tel-sultan-gaza-red-crescent-civil-defense-massacre-report-forensic-architecture-earshot"
+    },
+    {
+      "text": "Don't post generated/AI-edited comments. HN is for conversation between humans",
+      "link": "https://news.ycombinator.com/newsguidelines.html#generated"
+    },
+    {
+      "text": "I'm Tired of Talking to AI",
+      "link": "https://orchidfiles.com/im-tired-of-ai-generated-answers/"
+    },
+    {
+      "text": "Google Duplex: An AI System for Accomplishing Real World Tasks Over the Phone",
+      "link": "https://ai.googleblog.com/2018/05/duplex-ai-system-for-natural-conversation.html"
+    },
+    {
+      "text": "Google Chrome silently installs a 4 GB AI model on your device without consent",
+      "link": "https://www.thatprivacyguy.com/blog/chrome-silent-nano-install/"
     }
   ]
 }
