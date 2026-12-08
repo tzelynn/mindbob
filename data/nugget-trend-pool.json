@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-07T01:55:43.758Z",
+  "updated": "2026-12-08T06:47:04.087Z",
   "trends": [
-    {
-      "text": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "link": "https://arxiv.org/abs/2611.41908v1"
-    },
-    {
-      "text": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "link": "https://arxiv.org/abs/2611.41906v1"
-    },
-    {
-      "text": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
-      "link": "https://arxiv.org/abs/2611.41894v1"
-    },
     {
       "text": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
       "link": "https://arxiv.org/abs/2612.02448v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.06309v1"
     },
     {
-      "text": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-      "link": "https://arxiv.org/abs/2612.06305v1"
-    },
-    {
       "text": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
       "link": "https://arxiv.org/abs/2612.06304v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Google Chrome silently installs a 4 GB AI model on your device without consent",
       "link": "https://www.thatprivacyguy.com/blog/chrome-silent-nano-install/"
+    },
+    {
+      "text": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+      "link": "https://arxiv.org/abs/2612.10971v1"
+    },
+    {
+      "text": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
+      "link": "https://arxiv.org/abs/2612.10964v1"
+    },
+    {
+      "text": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+      "link": "https://arxiv.org/abs/2612.10961v1"
+    },
+    {
+      "text": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+      "link": "https://arxiv.org/abs/2612.10955v1"
     }
   ]
 }
