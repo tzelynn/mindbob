@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-08T06:47:04.087Z",
+  "updated": "2026-12-09T04:52:41.879Z",
   "trends": [
-    {
-      "text": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
-      "link": "https://arxiv.org/abs/2612.02448v1"
-    },
-    {
-      "text": "WASD: Writing Agents Steer Dreams",
-      "link": "https://arxiv.org/abs/2612.02446v1"
-    },
-    {
-      "text": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "link": "https://arxiv.org/abs/2612.02442v1"
-    },
     {
       "text": "Grounded Policy Learning for Computer Use Agents",
       "link": "https://arxiv.org/abs/2612.04357v1"
@@ -58,10 +46,6 @@
       "link": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/"
     },
     {
-      "text": "My AI skeptic friends are all nuts",
-      "link": "https://fly.io/blog/youre-all-nuts/"
-    },
-    {
       "text": "IDF killed Gaza aid workers at point blank range in 2025 massacre: Report",
       "link": "https://www.dropsitenews.com/p/israeli-soldiers-tel-sultan-gaza-red-crescent-civil-defense-massacre-report-forensic-architecture-earshot"
     },
@@ -96,6 +80,22 @@
     {
       "text": "CrossReplay: Prefix Caching Across Hybrid Language Models",
       "link": "https://arxiv.org/abs/2612.10955v1"
+    },
+    {
+      "text": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+      "link": "https://arxiv.org/abs/2612.12943v1"
+    },
+    {
+      "text": "Advancing broad learning through structured feature generation",
+      "link": "https://arxiv.org/abs/2612.12941v1"
+    },
+    {
+      "text": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+      "link": "https://arxiv.org/abs/2612.12939v1"
+    },
+    {
+      "text": "Sharp Minimax Regret for General Classes with Unbounded Weights",
+      "link": "https://arxiv.org/abs/2612.12938v1"
     }
   ]
 }

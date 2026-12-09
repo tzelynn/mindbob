@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-08T06:47:04.087Z",
+  "updated": "2026-12-09T04:52:41.879Z",
   "entries": [
-    {
-      "id": "2026-11-25",
-      "date": "2026-11-25",
-      "publishAt": "2026-11-25T00:00:00.000Z",
-      "fact": {
-        "text": "Donald Duck`s middle name is Fauntleroy.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "An AI agent published a hit piece on me",
-        "source": "pool",
-        "title": "An AI agent published a hit piece on me",
-        "link": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/"
-      }
-    },
     {
       "id": "2026-11-26",
       "date": "2026-11-26",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "My AI skeptic friends are all nuts",
         "link": "https://fly.io/blog/youre-all-nuts/"
+      }
+    },
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "publishAt": "2026-12-09T00:00:00.000Z",
+      "fact": {
+        "text": "There are more ways to shuffle a single deck of cards than there are atoms on Earth.",
+        "source": "bank"
+      },
+      "trend": {
+        "text": "Google Duplex: An AI System for Accomplishing Real World Tasks Over the Phone",
+        "source": "pool",
+        "title": "Google Duplex: An AI System for Accomplishing Real World Tasks Over the Phone",
+        "link": "https://ai.googleblog.com/2018/05/duplex-ai-system-for-natural-conversation.html"
       }
     }
   ]
