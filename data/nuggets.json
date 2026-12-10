@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-09T06:10:46.447Z",
+  "updated": "2026-12-10T08:53:42.272Z",
   "entries": [
-    {
-      "id": "2026-11-26",
-      "date": "2026-11-26",
-      "publishAt": "2026-11-26T00:00:00.000Z",
-      "fact": {
-        "text": "A cat uses its whiskers to determine if a space is too small to squeeze through.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "Constrained Diffusion from Binary Evaluations via Learned Doob h-Functions",
-        "source": "pool",
-        "title": "Constrained Diffusion from Binary Evaluations via Learned Doob h-Functions",
-        "link": "https://arxiv.org/abs/2611.29779v1"
-      }
-    },
     {
       "id": "2026-11-27",
       "date": "2026-11-27",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Google Duplex: An AI System for Accomplishing Real World Tasks Over the Phone",
         "link": "https://ai.googleblog.com/2018/05/duplex-ai-system-for-natural-conversation.html"
+      }
+    },
+    {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "publishAt": "2026-12-10T00:00:00.000Z",
+      "fact": {
+        "text": "Americans on average eat 18 acres of pizza every day.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+        "source": "pool",
+        "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+        "link": "https://arxiv.org/abs/2612.10961v1"
       }
     }
   ]

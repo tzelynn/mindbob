@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-09T04:52:41.879Z",
+  "updated": "2026-12-10T08:53:42.272Z",
   "trends": [
-    {
-      "text": "Grounded Policy Learning for Computer Use Agents",
-      "link": "https://arxiv.org/abs/2612.04357v1"
-    },
-    {
-      "text": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "link": "https://arxiv.org/abs/2612.04353v1"
-    },
-    {
-      "text": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-      "link": "https://arxiv.org/abs/2612.04338v1"
-    },
     {
       "text": "Learning to Learn Experiential Knowledge",
       "link": "https://arxiv.org/abs/2612.06319v1"
@@ -58,10 +46,6 @@
       "link": "https://orchidfiles.com/im-tired-of-ai-generated-answers/"
     },
     {
-      "text": "Google Duplex: An AI System for Accomplishing Real World Tasks Over the Phone",
-      "link": "https://ai.googleblog.com/2018/05/duplex-ai-system-for-natural-conversation.html"
-    },
-    {
       "text": "Google Chrome silently installs a 4 GB AI model on your device without consent",
       "link": "https://www.thatprivacyguy.com/blog/chrome-silent-nano-install/"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Sharp Minimax Regret for General Classes with Unbounded Weights",
       "link": "https://arxiv.org/abs/2612.12938v1"
+    },
+    {
+      "text": "On the science of autonomous research and discovery I",
+      "link": "https://arxiv.org/abs/2612.15488v1"
+    },
+    {
+      "text": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "link": "https://arxiv.org/abs/2612.15487v1"
+    },
+    {
+      "text": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "link": "https://arxiv.org/abs/2612.15475v1"
+    },
+    {
+      "text": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "link": "https://arxiv.org/abs/2612.15470v1"
     }
   ]
 }
