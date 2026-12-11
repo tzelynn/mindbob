@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-10T08:53:42.272Z",
+  "updated": "2026-12-11T10:23:10.087Z",
   "entries": [
-    {
-      "id": "2026-11-27",
-      "date": "2026-11-27",
-      "publishAt": "2026-11-27T00:00:00.000Z",
-      "fact": {
-        "text": "Weatherman Willard Scott was the first original Ronald McDonald.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "CALVIN-MAX: When Does a Mid-Execution Change Hurt a Robot Policy?",
-        "source": "pool",
-        "title": "CALVIN-MAX: When Does a Mid-Execution Change Hurt a Robot Policy?",
-        "link": "https://arxiv.org/abs/2611.31868v1"
-      }
-    },
     {
       "id": "2026-11-28",
       "date": "2026-11-28",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
         "link": "https://arxiv.org/abs/2612.10961v1"
+      }
+    },
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "publishAt": "2026-12-11T00:00:00.000Z",
+      "fact": {
+        "text": "The S in Harry S. Truman did not stand for anything.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+        "source": "pool",
+        "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+        "link": "https://arxiv.org/abs/2612.12939v1"
       }
     }
   ]

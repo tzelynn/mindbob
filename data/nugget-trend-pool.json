@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-10T08:53:42.272Z",
+  "updated": "2026-12-11T10:23:10.087Z",
   "trends": [
-    {
-      "text": "Learning to Learn Experiential Knowledge",
-      "link": "https://arxiv.org/abs/2612.06319v1"
-    },
-    {
-      "text": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "link": "https://arxiv.org/abs/2612.06318v1"
-    },
-    {
-      "text": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "link": "https://arxiv.org/abs/2612.06311v1"
-    },
     {
       "text": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
       "link": "https://arxiv.org/abs/2612.06308v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.10964v1"
     },
     {
-      "text": "GUAVA: GUiding Adaptation to Virtually Any Modality",
-      "link": "https://arxiv.org/abs/2612.10961v1"
-    },
-    {
       "text": "CrossReplay: Prefix Caching Across Hybrid Language Models",
       "link": "https://arxiv.org/abs/2612.10955v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
       "link": "https://arxiv.org/abs/2612.15470v1"
+    },
+    {
+      "text": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "link": "https://arxiv.org/abs/2612.17344v1"
+    },
+    {
+      "text": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "link": "https://arxiv.org/abs/2612.17340v1"
+    },
+    {
+      "text": "Agentic Video Motion Editing with Point Tracks",
+      "link": "https://arxiv.org/abs/2612.17336v1"
+    },
+    {
+      "text": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "link": "https://arxiv.org/abs/2612.17333v1"
     }
   ]
 }
