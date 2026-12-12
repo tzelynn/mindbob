@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-11T10:23:10.087Z",
+  "updated": "2026-12-12T10:35:56.819Z",
   "entries": [
-    {
-      "id": "2026-11-28",
-      "date": "2026-11-28",
-      "publishAt": "2026-11-28T00:00:00.000Z",
-      "fact": {
-        "text": "A raisin dropped in a glass of fresh champagne will bounce up and down continually from the bottom of the glass to the top.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "OrbACE: Orbital and Atomic Cluster Expansion",
-        "source": "pool",
-        "title": "OrbACE: Orbital and Atomic Cluster Expansion",
-        "link": "https://arxiv.org/abs/2611.33743v1"
-      }
-    },
     {
       "id": "2026-11-29",
       "date": "2026-11-29",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
         "link": "https://arxiv.org/abs/2612.12939v1"
+      }
+    },
+    {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "publishAt": "2026-12-12T00:00:00.000Z",
+      "fact": {
+        "text": "Walt Disney holds the world record for the most Academy Awards won by one person, he has won twenty statuettes, and twelve other plaques and certificates",
+        "source": "api"
+      },
+      "trend": {
+        "text": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+        "source": "pool",
+        "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+        "link": "https://arxiv.org/abs/2612.15475v1"
       }
     }
   ]

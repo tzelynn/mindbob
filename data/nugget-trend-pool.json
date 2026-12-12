@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-11T10:23:10.087Z",
+  "updated": "2026-12-12T10:35:56.819Z",
   "trends": [
-    {
-      "text": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "link": "https://arxiv.org/abs/2612.06308v1"
-    },
-    {
-      "text": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-      "link": "https://arxiv.org/abs/2612.06309v1"
-    },
-    {
-      "text": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "link": "https://arxiv.org/abs/2612.06304v1"
-    },
     {
       "text": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
       "link": "https://arxiv.org/abs/2612.06303v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.12941v1"
     },
     {
-      "text": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
-      "link": "https://arxiv.org/abs/2612.12939v1"
-    },
-    {
       "text": "Sharp Minimax Regret for General Classes with Unbounded Weights",
       "link": "https://arxiv.org/abs/2612.12938v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
       "link": "https://arxiv.org/abs/2612.17333v1"
+    },
+    {
+      "text": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "link": "https://arxiv.org/abs/2612.17326v1"
+    },
+    {
+      "text": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "link": "https://arxiv.org/abs/2612.17324v1"
+    },
+    {
+      "text": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "link": "https://arxiv.org/abs/2612.17322v1"
+    },
+    {
+      "text": "A reliable AI-powered Kaplan-Meier estimator",
+      "link": "https://arxiv.org/abs/2612.17321v1"
     }
   ]
 }
