@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-13T08:43:37.502Z",
+  "updated": "2026-12-14T09:00:12.488Z",
   "entries": [
-    {
-      "id": "2026-11-30",
-      "date": "2026-11-30",
-      "publishAt": "2026-11-30T00:00:00.000Z",
-      "fact": {
-        "text": "In Vermont, the ratio of cows to people is 10:1",
-        "source": "api"
-      },
-      "trend": {
-        "text": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-        "source": "pool",
-        "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-        "link": "https://arxiv.org/abs/2611.34920v1"
-      }
-    },
     {
       "id": "2026-12-01",
       "date": "2026-12-01",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Agentic Video Motion Editing with Point Tracks",
         "link": "https://arxiv.org/abs/2612.17336v1"
+      }
+    },
+    {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "publishAt": "2026-12-14T00:00:00.000Z",
+      "fact": {
+        "text": "The word \"samba\" means \"to rub navels together.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+        "source": "pool",
+        "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+        "link": "https://arxiv.org/abs/2612.17322v1"
       }
     }
   ]

@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-13T08:43:37.502Z",
+  "updated": "2026-12-14T09:00:12.488Z",
   "trends": [
-    {
-      "text": "Don't post generated/AI-edited comments. HN is for conversation between humans",
-      "link": "https://news.ycombinator.com/newsguidelines.html#generated"
-    },
-    {
-      "text": "I'm Tired of Talking to AI",
-      "link": "https://orchidfiles.com/im-tired-of-ai-generated-answers/"
-    },
-    {
-      "text": "Google Chrome silently installs a 4 GB AI model on your device without consent",
-      "link": "https://www.thatprivacyguy.com/blog/chrome-silent-nano-install/"
-    },
     {
       "text": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
       "link": "https://arxiv.org/abs/2612.10971v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.17340v1"
     },
     {
-      "text": "Agentic Video Motion Editing with Point Tracks",
-      "link": "https://arxiv.org/abs/2612.17336v1"
-    },
-    {
       "text": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
       "link": "https://arxiv.org/abs/2612.17333v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Air Con: $1697 for an on/off switch",
       "link": "https://blog.hopefullyuseful.com/blog/advantage-air-ezone-tablet-diy-repair/"
+    },
+    {
+      "text": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "link": "https://arxiv.org/abs/2612.19034v1"
+    },
+    {
+      "text": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "link": "https://arxiv.org/abs/2612.19031v1"
+    },
+    {
+      "text": "EigenMark : Robust and Undetectable Image Watermarking",
+      "link": "https://arxiv.org/abs/2612.19030v1"
+    },
+    {
+      "text": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "link": "https://arxiv.org/abs/2612.19029v1"
     }
   ]
 }
