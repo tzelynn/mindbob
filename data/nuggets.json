@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-14T09:00:12.488Z",
+  "updated": "2026-12-15T14:59:34.982Z",
   "entries": [
-    {
-      "id": "2026-12-01",
-      "date": "2026-12-01",
-      "publishAt": "2026-12-01T00:00:00.000Z",
-      "fact": {
-        "text": "India has a Bill of Rights for cows.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "I believe there are entire companies right now under AI psychosis",
-        "source": "pool",
-        "title": "I believe there are entire companies right now under AI psychosis",
-        "link": "https://twitter.com/mitchellh/status/2055380239711457578"
-      }
-    },
     {
       "id": "2026-12-02",
       "date": "2026-12-02",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
         "link": "https://arxiv.org/abs/2612.17322v1"
+      }
+    },
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "publishAt": "2026-12-15T00:00:00.000Z",
+      "fact": {
+        "text": "The name of all continents in the world end with the same letter that they start with.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Bypassing airport security via SQL injection",
+        "source": "pool",
+        "title": "Bypassing airport security via SQL injection",
+        "link": "https://ian.sh/tsa"
       }
     }
   ]

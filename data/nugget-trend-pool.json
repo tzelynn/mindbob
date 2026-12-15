@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-14T09:00:12.488Z",
+  "updated": "2026-12-15T14:59:34.982Z",
   "trends": [
-    {
-      "text": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
-      "link": "https://arxiv.org/abs/2612.10971v1"
-    },
-    {
-      "text": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
-      "link": "https://arxiv.org/abs/2612.10964v1"
-    },
-    {
-      "text": "CrossReplay: Prefix Caching Across Hybrid Language Models",
-      "link": "https://arxiv.org/abs/2612.10955v1"
-    },
     {
       "text": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
       "link": "https://arxiv.org/abs/2612.12943v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.17324v1"
     },
     {
-      "text": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-      "link": "https://arxiv.org/abs/2612.17322v1"
-    },
-    {
       "text": "A reliable AI-powered Kaplan-Meier estimator",
       "link": "https://arxiv.org/abs/2612.17321v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
       "link": "https://arxiv.org/abs/2612.19029v1"
+    },
+    {
+      "text": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "link": "https://arxiv.org/abs/2612.22960v1"
+    },
+    {
+      "text": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "link": "https://arxiv.org/abs/2612.22959v1"
+    },
+    {
+      "text": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "link": "https://arxiv.org/abs/2612.22953v1"
+    },
+    {
+      "text": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "link": "https://arxiv.org/abs/2612.22952v1"
     }
   ]
 }
