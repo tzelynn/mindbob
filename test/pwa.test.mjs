@@ -1,10 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-// registerSW() runs from the tail of main.js's async init(), long after the
-// document has finished loading — so it must not wait for a `load` event that
-// already fired. If it does, the SW never registers and the notification bell
-// (which awaits navigator.serviceWorker.ready) stays hidden forever.
+// registerSW() runs from a dynamic import, possibly after the document has
+// finished loading — so it must not wait for a `load` event that already fired,
+// or the SW never registers and offline support silently disappears.
 async function runRegisterSW(readyState) {
   const calls = { registered: [], listeners: [] };
   // Node exposes `navigator` as a getter-only global, so redefine it.

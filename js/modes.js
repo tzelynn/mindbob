@@ -2,10 +2,20 @@
 // mode menu, swipe navigation, and hash parsing. Pure module (no DOM) so it is
 // unit-testable in Node.
 
-export const MODES = ["nuggets", "brain", "mood", "doodle"];
+export const MODES = ["dump", "checklist", "mood", "doodle"];
+
+// Former mode names, so old bookmarks and history entries still land somewhere
+// sensible.
+const ALIASES = { nuggets: "dump", brain: "checklist" };
 
 export function isMode(m) {
   return MODES.includes(m);
+}
+
+// Any hash / history value -> a real mode (unknown values -> the landing mode).
+export function resolveMode(m) {
+  if (isMode(m)) return m;
+  return Object.hasOwn(ALIASES, m) ? ALIASES[m] : MODES[0];
 }
 
 // dir: -1 (previous) | +1 (next). Cyclical: past the last mode the move wraps

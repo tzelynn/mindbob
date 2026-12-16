@@ -1,10 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { MODES, isMode, nextMode, resolveSwipe } from "../js/modes.js";
+import { MODES, isMode, resolveMode, nextMode, resolveSwipe } from "../js/modes.js";
 
 test("MODES lists the four modes in display order", () => {
-  assert.deepEqual(MODES, ["nuggets", "brain", "mood", "doodle"]);
+  assert.deepEqual(MODES, ["dump", "checklist", "mood", "doodle"]);
 });
 
 test("isMode accepts known modes and rejects everything else", () => {
@@ -15,15 +15,15 @@ test("isMode accepts known modes and rejects everything else", () => {
 });
 
 test("nextMode steps through the order", () => {
-  assert.equal(nextMode("nuggets", 1), "brain");
-  assert.equal(nextMode("brain", 1), "mood");
-  assert.equal(nextMode("mood", -1), "brain");
-  assert.equal(nextMode("doodle", 1), "nuggets");
+  assert.equal(nextMode("dump", 1), "checklist");
+  assert.equal(nextMode("checklist", 1), "mood");
+  assert.equal(nextMode("mood", -1), "checklist");
+  assert.equal(nextMode("doodle", 1), "dump");
 });
 
 test("nextMode wraps around at both ends", () => {
-  assert.equal(nextMode("doodle", 1), "nuggets");
-  assert.equal(nextMode("nuggets", -1), "doodle");
+  assert.equal(nextMode("doodle", 1), "dump");
+  assert.equal(nextMode("dump", -1), "doodle");
 });
 
 test("nextMode cycles through every mode and returns home", () => {
@@ -59,4 +59,11 @@ test("resolveSwipe direction: swipe left advances, swipe right goes back", () =>
 test("resolveSwipe honours custom thresholds", () => {
   assert.equal(resolveSwipe(-30, 0, { minDx: 24 }), 1);
   assert.equal(resolveSwipe(-60, 50, { ratio: 1 }), 1);
+});
+
+test("resolveMode maps old names and falls back to the landing mode", () => {
+  assert.equal(resolveMode("mood"), "mood");
+  assert.equal(resolveMode("brain"), "checklist");
+  assert.equal(resolveMode("nuggets"), "dump");
+  for (const m of ["", undefined, "bogus", "constructor"]) assert.equal(resolveMode(m), "dump");
 });

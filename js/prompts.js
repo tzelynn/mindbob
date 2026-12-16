@@ -26,7 +26,10 @@ export function promptFor(dateSeed) {
 // file is missing/empty (offline, pre-cron).
 export async function getCurrentPrompt(date, now = new Date()) {
   try {
-    const res = await fetch("./data/prompts.json", { cache: "no-cache" });
+    const res = await fetch("./data/prompts.json", {
+      cache: "no-cache",
+      signal: AbortSignal.timeout(4000), // slow network -> offline word
+    });
     if (!res.ok) throw new Error("prompts " + res.status);
     const data = await res.json();
     const entries = Array.isArray(data?.entries) ? data.entries : [];

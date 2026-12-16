@@ -11,10 +11,8 @@
 //      still have changed. Then we purge the versioned caches ourselves (from
 //      the page — CacheStorage is same-origin, no message plumbing needed) so
 //      the reload refetches everything from the network.
-// The unversioned meta cache is never purged: it holds the last-notified id
-// (see sw.js), which must survive updates or the next check re-notifies.
+// User data is never at risk: it lives in localStorage/IndexedDB, not caches.
 
-const META_CACHE = "mindbob-meta";
 const WAIT_MS = 20000;
 
 function toast(status, text) {
@@ -51,9 +49,7 @@ async function pullNewWorker(reg) {
 async function purgeCaches() {
   try {
     const keys = await caches.keys();
-    await Promise.all(
-      keys.filter((k) => k !== META_CACHE).map((k) => caches.delete(k))
-    );
+    await Promise.all(keys.map((k) => caches.delete(k)));
   } catch {
     /* storage unavailable — the reload still hits the network for misses */
   }

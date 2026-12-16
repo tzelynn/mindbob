@@ -1,9 +1,8 @@
-// Shared helpers for the daily generators: fetch retry with backoff +
+// Shared helpers for the daily generator: fetch retry with backoff +
 // timeouts, and the upgrade-only work decision. Dependency-free; the pure
 // parts are unit-tested in test/lib.test.mjs.
 
 export const LLM_TIMEOUT = 20000; // chat/completions can exceed 8s
-export const SOURCE_TIMEOUT = 8000; // HN / arXiv / facts API
 
 // Exponential backoff schedule: 1s, 2s, 4s, ...
 export function retryDelay(attempt, base = 1000) {

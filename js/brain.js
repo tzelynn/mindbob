@@ -1,4 +1,5 @@
-// BRAIN dump: a to-do tab with two sections, both stored in localStorage (no
+// CHECKLIST mode (formerly "brain" — file names and storage keys keep the old
+// name so existing data carries over): a to-do tab with two sections, both stored in localStorage (no
 // backend). This module is DOM-free — storage + pure helpers only, so it's
 // unit-testable. Rendering lives in js/brainDecorate.js.
 //

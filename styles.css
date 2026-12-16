@@ -121,7 +121,7 @@ body {
   color: var(--ink);
 }
 
-/* Topbar action buttons (bell, update). They share one look; each keeps its
+/* Topbar action buttons (update). They share one look; each keeps its
    own class for behaviour-specific states. */
 .topbar-actions {
   display: flex;
@@ -212,68 +212,113 @@ body {
 .doodle-prompt strong { color: var(--accent); font-weight: inherit; }
 .app[data-mode="doodle"] .doodle-prompt { display: block; }
 
-/* The canvas + prompt belong to doodle mode; every other mode hides them. */
-.app[data-mode="nuggets"] .layer-canvas,
-.app[data-mode="nuggets"] .doodle-prompt,
-.app[data-mode="mood"] .layer-canvas,
-.app[data-mode="mood"] .doodle-prompt,
-.app[data-mode="brain"] .layer-canvas,
-.app[data-mode="brain"] .doodle-prompt { display: none; }
+/* The canvas belongs to doodle mode; every other mode hides (not clears) it. */
+.app:not([data-mode="doodle"]) .layer-canvas { display: none; }
 
-/* ---------- Nuggets ---------- */
-.layer-nuggets {
-  display: none;             /* shown only in nuggets mode (below) */
+/* ---------- Mind dump (landing) ---------- */
+.layer-dump {
+  display: none;               /* shown only in dump mode (below) */
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 18px;
-  padding: 7vmin 8vmin;
+  padding: 3vmin 6vmin calc(8vmin + var(--safe-bottom));
   overflow-y: auto;
-  /* only vertical scroll here; horizontal drags must reach the .stage swipe
-     handler, not scroll the layer sideways (overflow-y:auto would otherwise
-     compute overflow-x to auto) */
-  overflow-x: hidden;
+  overflow-x: hidden;          /* horizontal drags → swipe, not sideways scroll */
   touch-action: pan-y;
 }
-.app[data-mode="nuggets"] .layer-nuggets { display: flex; }
+.app[data-mode="dump"] .layer-dump { display: flex; }
+.layer-dump > * { width: 100%; max-width: 560px; flex: 0 0 auto; }
 
-.nugget {
-  width: 100%;                 /* fit the padded layer, never overflow sideways */
-  max-width: 460px;
-  background: rgba(255, 255, 255, 0.45);
-  border-radius: 18px;
-  padding: 18px 20px 20px;
-  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
-  border-left: 4px solid var(--accent);   /* the per-card accent bar distinguishes the two */
+.dump-composer {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 22px;
+  padding: 18px 18px 14px 20px;
+  box-shadow: 0 2px 18px rgba(0, 0, 0, 0.07);
 }
-.nugget-fact { border-left-color: var(--muted); }
-.nugget-trend { border-left-color: var(--accent); }
+.dump-input {
+  appearance: none;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: clamp(1.15rem, 4vw, 1.4rem);
+  line-height: 1.45;
+  padding: 0;
+  min-height: 4.35em;          /* 3 lines */
+  max-height: 45vh;
+  overflow-y: auto;
+}
+.dump-input::placeholder { color: var(--muted); }
+.dump-composer:focus-within { box-shadow: 0 0 0 1.5px var(--accent), 0 2px 18px rgba(0, 0, 0, 0.07); }
+.dump-save {
+  align-self: flex-end;
+  appearance: none;
+  border: 0;
+  background: var(--ink);
+  color: var(--bg);
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 9px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+.dump-save:active { transform: scale(0.96); }
 
-.nugget-label {
-  margin: 0 0 8px;
+.dump-notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;            /* reserved, so undo appearing doesn't shift notes */
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.dump-day {
+  margin: 14px 0 4px;
   font-size: 0.78rem;
   font-weight: 400;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--accent);
 }
-
-.nugget-text {
-  margin: 0;
-  font-size: clamp(1.05rem, 3.6vw, 1.4rem);
-  line-height: 1.45;
+.dump-day:first-child { margin-top: 0; }
+.dump-list { list-style: none; margin: 0; padding: 0; }
+.dump-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+.dump-note:last-child { border-bottom: 0; }
+.dump-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: clamp(1rem, 3.6vw, 1.15rem);
+  line-height: 1.5;
   color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  cursor: text;
+  border-radius: 6px;
 }
-
-.nugget-source {
-  display: inline-block;
-  margin-top: 12px;
-  font-size: 0.8rem;
-  letter-spacing: 0.04em;
-  color: var(--muted);
-  text-decoration: none;
-  border-bottom: 1px solid var(--accent);
+.dump-text:focus-visible { outline: 1.5px solid var(--accent); outline-offset: 3px; }
+.dump-edit {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  padding: 0;
+  resize: none;
+  overflow: hidden;
 }
+.dump-empty { margin: 12px 0; text-align: center; color: var(--muted); }
 
 /* ---------- Mood tracker ---------- */
 .layer-mood {
@@ -478,9 +523,9 @@ body {
 .mood-cell-year.is-today { box-shadow: 0 0 0 1.5px var(--ink); }
 .mood-cell-year.is-selected { box-shadow: 0 0 0 1.5px var(--accent); }
 
-/* ---------- Brain dump ---------- */
+/* ---------- Checklist (.brain-*) ---------- */
 .layer-brain {
-  display: none;               /* shown only in brain mode (below) */
+  display: none;               /* shown only in checklist mode (below) */
   flex-direction: column;
   align-items: center;
   gap: 18px;
@@ -489,9 +534,8 @@ body {
   overflow-x: hidden;          /* horizontal drags → swipe, not sideways scroll */
   touch-action: pan-y;
 }
-.app[data-mode="brain"] .layer-brain { display: flex; }
+.app[data-mode="checklist"] .layer-brain { display: flex; }
 
-/* the two cards reuse the nugget card idiom */
 .brain-card {
   width: 100%;                 /* fit the padded layer, never overflow sideways */
   max-width: 460px;
@@ -806,5 +850,3 @@ body {
   display: none;
 }
 .app .status.is-toast { display: block; }
-
-.is-loading .layer-nuggets { opacity: 0.3; }
