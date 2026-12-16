@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-15T14:59:34.982Z",
+  "updated": "2026-12-16T09:14:07.511Z",
   "trends": [
-    {
-      "text": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
-      "link": "https://arxiv.org/abs/2612.12943v1"
-    },
-    {
-      "text": "Advancing broad learning through structured feature generation",
-      "link": "https://arxiv.org/abs/2612.12941v1"
-    },
-    {
-      "text": "Sharp Minimax Regret for General Classes with Unbounded Weights",
-      "link": "https://arxiv.org/abs/2612.12938v1"
-    },
     {
       "text": "On the science of autonomous research and discovery I",
       "link": "https://arxiv.org/abs/2612.15488v1"
@@ -58,10 +46,6 @@
       "link": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/"
     },
     {
-      "text": "Bypassing airport security via SQL injection",
-      "link": "https://ian.sh/tsa"
-    },
-    {
       "text": "Air Con: $1697 for an on/off switch",
       "link": "https://blog.hopefullyuseful.com/blog/advantage-air-ezone-tablet-diy-repair/"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Silent Completion: What Language Models Do with Unstated Physical Premises",
       "link": "https://arxiv.org/abs/2612.22952v1"
+    },
+    {
+      "text": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "link": "https://arxiv.org/abs/2612.25144v1"
+    },
+    {
+      "text": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "link": "https://arxiv.org/abs/2612.25139v1"
+    },
+    {
+      "text": "The Case for Machine Cognition",
+      "link": "https://arxiv.org/abs/2612.25135v1"
+    },
+    {
+      "text": "Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "link": "https://arxiv.org/abs/2612.25133v1"
     }
   ]
 }

@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-15T14:59:34.982Z",
+  "updated": "2026-12-16T09:14:07.511Z",
   "entries": [
-    {
-      "id": "2026-12-02",
-      "date": "2026-12-02",
-      "publishAt": "2026-12-02T00:00:00.000Z",
-      "fact": {
-        "text": "Until 1994, world maps and globes sold in Albania only had Albania on them.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "Local AI needs to be the norm",
-        "source": "pool",
-        "title": "Local AI needs to be the norm",
-        "link": "https://unix.foo/posts/local-ai-needs-to-be-norm/"
-      }
-    },
     {
       "id": "2026-12-03",
       "date": "2026-12-03",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "Bypassing airport security via SQL injection",
         "link": "https://ian.sh/tsa"
+      }
+    },
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "publishAt": "2026-12-16T00:00:00.000Z",
+      "fact": {
+        "text": "On average, 100 people choke to death on ball-point pens every year.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "EigenMark : Robust and Undetectable Image Watermarking",
+        "source": "pool",
+        "title": "EigenMark : Robust and Undetectable Image Watermarking",
+        "link": "https://arxiv.org/abs/2612.19030v1"
       }
     }
   ]
