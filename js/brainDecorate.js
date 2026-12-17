@@ -1,7 +1,7 @@
-// BRAIN mode render: two cards — a monthly recurring checklist (checked items
+// CHECKLIST mode render: two cards — a monthly recurring checklist (checked items
 // grey out and sink to the bottom, resetting each month) and an ad-hoc to-do
 // list (items grey briefly, then vanish once done). Lazy-imported by main.js on
-// first entry into brain mode (like nuggetsDecorate / moodDecorate). Rebuilds
+// first entry into checklist mode (like moodDecorate). Rebuilds
 // its subtree on every paint; reads fresh from brain.js each time.
 import {
   readMonthly,

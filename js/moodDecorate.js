@@ -1,6 +1,6 @@
 // MOOD mode render: a logging strip (5 tinted line-art glyphs) plus a
 // year-in-pixels history grid with week / month / year zoom. Lazy-imported by
-// main.js on first entry to mood mode (like nuggetsDecorate / doodleDecorate).
+// main.js on first entry to mood mode (like doodleDecorate).
 // Rebuilds its subtree on every paint; reads fresh from localStorage each time.
 import {
   MOOD_LEVELS,

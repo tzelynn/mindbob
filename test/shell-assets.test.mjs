@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { join, dirname } from "node:path";
 
@@ -58,4 +58,23 @@ test("SHELL_ASSETS covers the full import graph of js/ modules", () => {
     [],
     `SHELL_ASSETS is missing these modules (offline load will break): ${missing.join(", ")}`
   );
+});
+
+test("SHELL_ASSETS lists only files that exist", () => {
+  const assets = extractShellAssets(readFileSync(join(root, "sw.js"), "utf8"));
+  assert.deepEqual(assets.filter((a) => !existsSync(join(root, a))), []);
+});
+
+test("index.html modulepreloads exactly main.js's static import graph", () => {
+  const graph = new Set();
+  const visit = (file) => {
+    if (graph.has(file)) return;
+    graph.add(file);
+    const source = readFileSync(join(root, "js", file), "utf8");
+    for (const m of source.matchAll(/^(?:import|\}) .*?from "\.\/([^"]+)";/gm)) visit(m[1]);
+  };
+  visit("main.js");
+  const html = readFileSync(join(root, "index.html"), "utf8");
+  const preloaded = [...html.matchAll(/rel="modulepreload" href="\.\/js\/([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(preloaded.sort(), [...graph].sort());
 });

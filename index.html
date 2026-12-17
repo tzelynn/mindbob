@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>mindbob</title>
-  <meta name="description" content="A calm daily fun fact and tech trend, plus a doodle canvas, mood tracker and brain dump." />
+  <meta name="description" content="A calm place to dump your thoughts, plus a checklist, mood tracker and doodle canvas." />
 
   <!-- PWA -->
   <link rel="manifest" href="./manifest.webmanifest" />
@@ -17,9 +17,16 @@
 
   <link rel="preload" href="./assets/fonts/Eggi-Regular.ttf" as="font" type="font/ttf" crossorigin />
   <link rel="stylesheet" href="./styles.css" />
+  <!-- main.js's static import graph, fetched in parallel instead of as a waterfall -->
+  <link rel="modulepreload" href="./js/main.js" />
+  <link rel="modulepreload" href="./js/modes.js" />
+  <link rel="modulepreload" href="./js/palette.js" />
+  <link rel="modulepreload" href="./js/util.js" />
+  <link rel="modulepreload" href="./js/dump.js" />
+  <link rel="modulepreload" href="./js/dumpDecorate.js" />
 </head>
 <body>
-  <main id="app" class="app" data-mode="nuggets">
+  <main id="app" class="app" data-mode="dump">
     <!-- Minimal top bar -->
     <header class="topbar">
       <span class="brand">mindbob</span>
@@ -28,14 +35,13 @@
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16" />
           </svg>
-          <span id="modeMenuLabel">nuggets</span>
+          <span id="modeMenuLabel">dump</span>
         </button>
         <!-- items built in JS from MODES (js/modes.js) -->
         <div id="modeMenuList" class="mode-menu-list" role="menu" aria-label="Display mode" hidden></div>
       </div>
       <div class="topbar-actions">
-        <button id="notifyBell" class="icon-btn notify-bell" type="button" aria-pressed="false" aria-label="Notify me of the daily fun fact" title="Notify me of the daily fun fact" hidden>🔔</button>
-        <button id="updateBtn" class="icon-btn update-btn" type="button" aria-label="Update to the latest version" title="Update to the latest version" hidden>⟳</button>
+        <button id="updateBtn" class="icon-btn update-btn" type="button" aria-label="Update to the latest version" title="Update to the latest version">⟳</button>
       </div>
     </header>
 
@@ -47,16 +53,15 @@
       <!-- bounded drawing canvas (doodle mode only) -->
       <canvas id="drawCanvas" class="layer-canvas" aria-hidden="true"></canvas>
 
-      <!-- the nuggets (nuggets mode) — the landing content -->
-      <div id="nuggetsEl" class="layer layer-nuggets">
-        <article class="nugget nugget-fact">
-          <h2 class="nugget-label">fun fact</h2>
-          <p class="nugget-text" id="nuggetFact"></p>
-        </article>
-        <article class="nugget nugget-trend">
-          <h2 class="nugget-label">tech trend</h2>
-          <p class="nugget-text" id="nuggetTrend"></p>
-        </article>
+      <!-- the mind dump (dump mode) — the landing screen. The composer is static
+           markup so it is on screen before any JS runs. -->
+      <div id="dumpEl" class="layer layer-dump">
+        <form id="dumpForm" class="dump-composer">
+          <textarea id="dumpInput" class="dump-input" rows="3" placeholder="what's on your mind?" aria-label="What's on your mind?"></textarea>
+          <button class="dump-save" type="submit">dump it</button>
+        </form>
+        <p id="dumpNotice" class="dump-notice" role="status"></p>
+        <div id="dumpNotes" class="dump-notes"></div>
       </div>
 
       <!-- the mood tracker (mood mode) -->
@@ -66,7 +71,7 @@
         <div id="moodGrid" class="mood-grid"></div>
       </div>
 
-      <!-- the brain dump (brain mode) -->
+      <!-- the checklist (checklist mode) -->
       <div id="brainEl" class="layer layer-brain" aria-hidden="true">
         <article class="brain-card">
           <h2 class="brain-label">monthly</h2>

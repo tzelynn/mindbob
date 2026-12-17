@@ -1,12 +1,12 @@
-// Entry point: load today's nuggets, theme the app, render the active mode,
-// wire the mode menu + swipe navigation, and register the service worker.
-import { MODES, isMode, nextMode, resolveSwipe } from "./modes.js";
+// Entry point: theme the app, render the active mode, wire the mode menu +
+// swipe navigation, then (after first render) register the service worker.
+//
+// Startup rule: nothing before the first render may touch the network. Keep the
+// static imports to what the landing mode needs, and mirror them in index.html's
+// modulepreload list (test/shell-assets.test.mjs checks it).
+import { MODES, resolveMode, nextMode, resolveSwipe } from "./modes.js";
 import { paletteFor, doodlePaletteFor, applyPalette } from "./palette.js";
-import { registerSW } from "./pwa.js";
-import { getCurrentPrompt } from "./prompts.js";
-import { initNotifications } from "./notify.js";
-import { initUpdate } from "./update.js";
-import { getCurrentNuggets } from "./nuggets.js";
+import { initDump, renderDump } from "./dumpDecorate.js";
 import { todayDate } from "./util.js";
 
 const refs = {
@@ -20,11 +20,11 @@ const refs = {
   modeMenuList: document.getElementById("modeMenuList"),
   modeMenuLabel: document.getElementById("modeMenuLabel"),
   doodleWord: document.getElementById("doodleWord"),
-  notifyBell: document.getElementById("notifyBell"),
   updateBtn: document.getElementById("updateBtn"),
-  nuggetsEl: document.getElementById("nuggetsEl"),
-  nuggetFact: document.getElementById("nuggetFact"),
-  nuggetTrend: document.getElementById("nuggetTrend"),
+  dumpForm: document.getElementById("dumpForm"),
+  dumpInput: document.getElementById("dumpInput"),
+  dumpNotice: document.getElementById("dumpNotice"),
+  dumpNotes: document.getElementById("dumpNotes"),
   moodEl: document.getElementById("moodEl"),
   moodLog: document.getElementById("moodLog"),
   moodZoom: document.getElementById("moodZoom"),
@@ -45,41 +45,28 @@ const state = {
   promptWord: "",
   doodle: null, // lazily-loaded doodle controller
   gallery: null, // lazily-loaded gallery overlay controller
-  nuggets: null, // today's nuggets entry (fetched once, during init)
-  nuggetsMod: null, // lazily-loaded nuggets render module
   moodMod: null, // lazily-loaded mood render module
-  brainMod: null, // lazily-loaded brain render module
+  brainMod: null, // lazily-loaded checklist render module
 };
 
-async function init() {
-  refs.app.classList.add("is-loading");
-
-  // Nuggets are the landing content AND the notification payload, so they are
-  // fetched eagerly here rather than on first entry into nuggets mode.
-  state.nuggets = await getCurrentNuggets();
+function init() {
   state.palette = paletteFor(state.date);
   state.doodlePalette = doodlePaletteFor(state.date);
-  applyPalette(state.palette, refs.app);
-
-  state.promptWord = await getCurrentPrompt(state.date);
-  refs.doodleWord.textContent = state.promptWord;
 
   buildModeMenu(); // before the first setMode — setActiveTab touches the items
-
-  const hashMode = location.hash.slice(1);
-  await setMode(isMode(hashMode) ? hashMode : MODES[0]);
+  initDump(refs);
+  setMode(resolveMode(location.hash.slice(1)));
   // seed history so the browser/PWA back button steps through modes instead of
   // exiting the app on the very first press
   history.replaceState({ mode: state.mode }, "", "#" + state.mode);
-  refs.app.classList.remove("is-loading");
 
   initMenu();
   initSwipe(refs.stage);
   initHistory();
 
-  registerSW();
-  initNotifications(refs.notifyBell, state);
-  initUpdate(refs.updateBtn, refs.status);
+  // Not needed for first render, so not in the critical path.
+  import("./pwa.js").then((m) => m.registerSW());
+  import("./update.js").then((m) => m.initUpdate(refs.updateBtn, refs.status));
 }
 
 // ---------- mode menu (single icon trigger + dropdown) ----------
@@ -193,11 +180,7 @@ function initHistory() {
       return;
     }
     const hash = location.hash.slice(1);
-    const mode = isMode(e.state?.mode)
-      ? e.state.mode
-      : isMode(hash)
-        ? hash
-        : MODES[0];
+    const mode = resolveMode(e.state?.mode ?? hash);
     setMode(mode); // render only — popstate must not push another entry
   });
 }
@@ -226,23 +209,34 @@ async function setMode(mode) {
 
   // Leave-state cleanup for the modes we're not entering.
   if (mode !== "doodle" && state.doodle) state.doodle.deactivate();
-  if (mode !== "nuggets" && state.nuggetsMod) state.nuggetsMod.clearNuggets(refs);
   if (mode !== "mood" && state.moodMod) state.moodMod.clearMood(refs);
-  if (mode !== "brain" && state.brainMod) state.brainMod.clearBrain(refs);
+  if (mode !== "checklist" && state.brainMod) state.brainMod.clearBrain(refs);
 
   if (mode === "doodle") {
     if (!state.doodle) {
-      const mod = await import("./doodleDecorate.js");
-      state.doodle = mod.createDoodleDecorator(refs, state);
+      const [mod, prompts] = await Promise.all([
+        import("./doodleDecorate.js"),
+        import("./prompts.js"),
+      ]);
+      if (!state.doodle) {
+        // Usable straight away on the offline word; the generated one is
+        // shown as soon as it arrives.
+        state.promptWord = prompts.promptFor(state.date);
+        prompts.getCurrentPrompt(state.date).then((word) => {
+          state.promptWord = word;
+          refs.doodleWord.textContent = word;
+        });
+        state.doodle = mod.createDoodleDecorator(refs, state);
+      }
+      if (state.mode !== mode) return; // switched away while loading
     }
     state.doodle.activate();
-  } else if (mode === "nuggets") {
-    if (!state.nuggetsMod) state.nuggetsMod = await import("./nuggetsDecorate.js");
-    state.nuggetsMod.renderNuggets(refs, state.nuggets);
+  } else if (mode === "dump") {
+    renderDump(refs);
   } else if (mode === "mood") {
     if (!state.moodMod) state.moodMod = await import("./moodDecorate.js");
     state.moodMod.renderMood(refs, state);
-  } else if (mode === "brain") {
+  } else if (mode === "checklist") {
     if (!state.brainMod) state.brainMod = await import("./brainDecorate.js");
     state.brainMod.renderBrain(refs, state);
   }

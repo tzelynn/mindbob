@@ -1,7 +1,7 @@
 {
   "name": "mindbob",
   "short_name": "mindbob",
-  "description": "A calm daily fun fact and tech trend, plus a doodle canvas, mood tracker and brain dump.",
+  "description": "A calm place to dump your thoughts, plus a checklist, mood tracker and doodle canvas.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

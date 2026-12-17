@@ -40,8 +40,7 @@ function todayUTC() {
   return new Date().toISOString().slice(0, 10); // YYYY-MM-DD
 }
 
-// publish instant anchored to the date, NOT wall-clock now (mirrors the
-// nuggets generator), so the client selection is stable.
+// publish instant anchored to the date, NOT wall-clock now, so the client selection is stable.
 function publishAtFor(date) {
   return `${date}T00:00:00.000Z`;
 }

@@ -125,11 +125,6 @@ test("planWork: retry lower tiers, skip the best tier", () => {
   assert.equal(planWork("fallback", "llm"), "retry");
   assert.equal(planWork("seed", "llm"), "retry");
   assert.equal(planWork("llm", "llm"), "skip");
-  // nuggets tiers
-  assert.equal(planWork("bank", "api"), "retry");
-  assert.equal(planWork("builtin", "api"), "retry");
-  assert.equal(planWork("api", "api"), "skip");
-  assert.equal(planWork("pool", "llm"), "retry");
 });
 
 test("planWork: force always regenerates", () => {
