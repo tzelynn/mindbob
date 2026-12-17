@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-16T09:14:07.511Z",
+  "updated": "2026-12-17T01:27:49.535Z",
   "trends": [
-    {
-      "text": "On the science of autonomous research and discovery I",
-      "link": "https://arxiv.org/abs/2612.15488v1"
-    },
-    {
-      "text": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "link": "https://arxiv.org/abs/2612.15487v1"
-    },
-    {
-      "text": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-      "link": "https://arxiv.org/abs/2612.15470v1"
-    },
     {
       "text": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
       "link": "https://arxiv.org/abs/2612.17344v1"
@@ -58,10 +46,6 @@
       "link": "https://arxiv.org/abs/2612.19031v1"
     },
     {
-      "text": "EigenMark : Robust and Undetectable Image Watermarking",
-      "link": "https://arxiv.org/abs/2612.19030v1"
-    },
-    {
       "text": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
       "link": "https://arxiv.org/abs/2612.19029v1"
     },
@@ -96,6 +80,22 @@
     {
       "text": "Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
       "link": "https://arxiv.org/abs/2612.25133v1"
+    },
+    {
+      "text": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "link": "https://arxiv.org/abs/2612.25128v1"
+    },
+    {
+      "text": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "link": "https://arxiv.org/abs/2612.25122v1"
+    },
+    {
+      "text": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+      "link": "https://arxiv.org/abs/2612.25112v1"
+    },
+    {
+      "text": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "link": "https://arxiv.org/abs/2612.25108v1"
     }
   ]
 }

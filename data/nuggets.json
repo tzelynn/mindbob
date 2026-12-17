@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-16T09:14:07.511Z",
+  "updated": "2026-12-17T01:27:49.535Z",
   "entries": [
-    {
-      "id": "2026-12-03",
-      "date": "2026-12-03",
-      "publishAt": "2026-12-03T00:00:00.000Z",
-      "fact": {
-        "text": "A shark is the only fish that can blink with both eyes.",
-        "source": "api"
-      },
-      "trend": {
-        "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "source": "pool",
-        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "link": "https://arxiv.org/abs/2611.41901v1"
-      }
-    },
     {
       "id": "2026-12-04",
       "date": "2026-12-04",
@@ -209,6 +194,21 @@
         "source": "pool",
         "title": "EigenMark : Robust and Undetectable Image Watermarking",
         "link": "https://arxiv.org/abs/2612.19030v1"
+      }
+    },
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "publishAt": "2026-12-17T00:00:00.000Z",
+      "fact": {
+        "text": "The Earth experiences 50,000 Earth quakes per year and is hit by Lightning 100 times a second.",
+        "source": "api"
+      },
+      "trend": {
+        "text": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+        "source": "pool",
+        "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+        "link": "https://arxiv.org/abs/2612.22953v1"
       }
     }
   ]
