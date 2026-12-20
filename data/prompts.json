@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-19T00:54:08.719Z",
+  "updated": "2026-12-20T00:02:38.988Z",
   "entries": [
-    {
-      "id": "2026-12-06",
-      "date": "2026-12-06",
-      "publishAt": "2026-12-06T00:00:00.000Z",
-      "word": "fork",
-      "source": "fallback"
-    },
     {
       "id": "2026-12-07",
       "date": "2026-12-07",
@@ -97,6 +90,13 @@
       "date": "2026-12-19",
       "publishAt": "2026-12-19T00:00:00.000Z",
       "word": "teapot",
+      "source": "fallback"
+    },
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "publishAt": "2026-12-20T00:00:00.000Z",
+      "word": "spoon",
       "source": "fallback"
     }
   ]
