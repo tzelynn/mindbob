@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-31T01:08:21.815Z",
+  "updated": "2027-01-01T01:27:36.003Z",
   "entries": [
-    {
-      "id": "2026-12-18",
-      "date": "2026-12-18",
-      "publishAt": "2026-12-18T00:00:00.000Z",
-      "word": "mug",
-      "source": "fallback"
-    },
     {
       "id": "2026-12-19",
       "date": "2026-12-19",
@@ -97,6 +90,13 @@
       "date": "2026-12-31",
       "publishAt": "2026-12-31T00:00:00.000Z",
       "word": "butterfly",
+      "source": "fallback"
+    },
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "publishAt": "2027-01-01T00:00:00.000Z",
+      "word": "cup",
       "source": "fallback"
     }
   ]
